@@ -1,0 +1,6 @@
+.env
+.venv
+__pycache__/
+*.pyc
+relatorio_*.md
+.pytest_cache/
