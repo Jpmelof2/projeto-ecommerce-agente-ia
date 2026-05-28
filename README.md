@@ -1,5 +1,16 @@
 # 🤖 E-commerce IA — Agente de Dados com Bot Telegram
 
+> **Este projeto faz parte de um ecossistema completo de dados para e-commerce.**
+>
+> O agente de IA consome os **Data Marts Gold** produzidos pela **E-commerce Data Platform**, permitindo que diretores façam perguntas em linguagem natural sobre vendas, clientes e pricing via Telegram.
+>
+> Diferente do dashboard tradicional, este projeto adiciona uma camada de **IA generativa com tool use**, onde o modelo consulta o banco PostgreSQL em tempo real para responder perguntas executivas.
+>
+> **Projetos relacionados:**
+>
+> * **Data Platform (engenharia de dados):** https://github.com/Jpmelof2/projeto-ecommerce-data-platform
+> * **Analytics Dashboard (visualização executiva):** https://github.com/Jpmelof2/projeto-ecommerce-dashboard
+
 Agente de inteligência artificial que conecta os **Data Marts Gold** de um e-commerce ao Telegram, permitindo consultas em linguagem natural, relatórios executivos automáticos e análises em tempo real via Claude API com **tool use**.
 
 Este projeto é a evolução natural do [E-commerce Analytics Dashboard](https://github.com/Jpmelof2/projeto-ecommerce-dashboard): enquanto o dashboard exige que o usuário navegue por páginas, o agente responde qualquer pergunta diretamente no Telegram — executando queries SQL dinamicamente conforme necessário.
